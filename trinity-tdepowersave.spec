@@ -21,7 +21,7 @@ Version:	14.1.6
 Release:	1
 Summary:	Power management applet for Trinity
 Group:		Applications/Utilities
-URL:		http://www.trinitydesktop.org/
+URL:		https://www.trinitydesktop.org/
 
 License:	GPLv2+
 
